@@ -1,5 +1,3 @@
-/* eslint-disable import/no-extraneous-dependencies */
-/* eslint-disable no-param-reassign */
 import {
   app, ipcMain, BrowserWindow, nativeTheme,
 } from 'electron';
@@ -23,7 +21,6 @@ const setListeners = (win: BrowserWindow) => {
   ipcMain.on('set-autolaunch', (_event, ...args) => {
     app.setLoginItemSettings({
       openAtLogin: args[0],
-      openAsHidden: true,
       name: 'Erin',
     });
   });

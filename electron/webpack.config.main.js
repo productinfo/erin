@@ -12,15 +12,6 @@ module.exports = {
     path: path.join(__dirname, '../build'),
     filename: 'main.js',
   },
-  module: {
-    rules: [
-      {
-        test: /\.js$/,
-        loader: 'babel-loader',
-        exclude: /node_modules/,
-      },
-    ],
-  },
   optimization: {
     minimize: true,
     minimizer: [

@@ -4,6 +4,11 @@ declare namespace NodeJS {
     }
 }
 
+declare interface Window {
+    require: NodeRequire;
+    process: NodeJS.Process;
+}
+
 declare module '*.svg' {
     const src: string;
     export default src;
@@ -13,3 +18,5 @@ declare module '*.png' {
     const value: any;
     export default value;
 }
+
+declare module '*.scss';

@@ -25,7 +25,7 @@ interface InnerProps {
 }
 
 const renderOptions = (handleClick: (quality: QualityInterface) => void) => {
-  const elements: JSX.Element[] = [];
+  const elements: React.JSX.Element[] = [];
 
   options.forEach((option) => {
     const { value, label } = option;

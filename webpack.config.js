@@ -24,11 +24,11 @@ module.exports = {
       },
       {
         test: /\.svg$/,
-        use: 'raw-loader',
+        type: 'asset/source',
       },
       {
         test: /\.png$/,
-        use: 'file-loader',
+        type: 'asset/resource',
       },
       {
         test: /\.scss$/,

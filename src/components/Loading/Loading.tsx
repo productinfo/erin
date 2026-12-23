@@ -3,7 +3,7 @@ import { General } from '@icons/UI';
 import './Loading.scss';
 
 const Loading: FC = () => {
-  const circles: JSX.Element[] = [];
+  const circles: React.JSX.Element[] = [];
   const amount = 3;
 
   for (let i = 0; i < amount; i += 1) {

@@ -49,10 +49,6 @@ const ArrowWrapper: FC<ArrowProps> = ({ children, handleClick }: ArrowProps) => 
   </div>
 );
 
-ArrowWrapper.defaultProps = {
-  children: undefined,
-};
-
 const InnerPicker: FC<InnerProps> = ({
   collection, isDownloadAllowed, pictureIndex,
   handleForwardClick, handleBackClick, setWallpaperByIndex,

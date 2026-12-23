@@ -23,7 +23,7 @@ interface InnerProps extends Handlers {
   src: string,
   isDownloadAllowed: boolean,
   href: string,
-  Content: () => JSX.Element,
+  Content: () => React.JSX.Element,
 }
 
 const InnerHome: FC<InnerProps> = ({

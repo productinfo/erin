@@ -6,7 +6,7 @@ const { shell } = window.require('electron');
 interface LinkInterface {
   title?: string,
   href: string,
-  Content?: React.FC<React.SVGProps<SVGSVGElement>> | (() => JSX.Element)
+  Content?: React.FC<React.SVGProps<SVGSVGElement>> | (() => React.JSX.Element)
 }
 
 interface Props {
@@ -15,7 +15,7 @@ interface Props {
   }
 }
 
-const Link: FC<LinkInterface> = ({ Content, title, href }: LinkInterface) => (
+const Link: FC<LinkInterface> = ({ Content, title = '', href }: LinkInterface) => (
   <button
     type="button"
     className="link"
@@ -25,11 +25,6 @@ const Link: FC<LinkInterface> = ({ Content, title, href }: LinkInterface) => (
     { title && <p className="title">{ title }</p> }
   </button>
 );
-
-Link.defaultProps = {
-  title: '',
-  Content: undefined,
-};
 
 const Links: FC<Props> = ({ links }: Props) => (
   <div className="links">

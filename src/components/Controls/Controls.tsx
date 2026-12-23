@@ -16,7 +16,7 @@ interface WrapperProps {
 }
 
 const renderButtons = (icons: Icons, handleClick: (name: keyof Icons) => void) => {
-  const result: JSX.Element[] = [];
+  const result: React.JSX.Element[] = [];
 
   Object.keys(icons).forEach((key) => {
     const Icon = icons[key as keyof Icons];

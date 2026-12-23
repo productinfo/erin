@@ -1,69 +1,71 @@
 {
   "compilerOptions": {
-    "baseUrl": "./",
-    "target": "es6",
+    "target": "ES2022",
     "module": "commonjs",
     "lib": [
-      "esnext",
+      "ES2022",
       "dom",
       "dom.iterable"
+    ],
+    "types": [
+      "jest",
+      "node"
     ],
     "jsx": "react",
     "sourceMap": true,
     "outDir": "./build/",
     "removeComments": true,
     "strict": true,
-    "esModuleInterop": true,
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true,
     "paths": {
       "@/*": [
-        "src/components/*"
+        "./src/components/*"
       ],
       "@icons/*": [
-        "src/assets/Icons/*"
+        "./src/assets/Icons/*"
       ],
       "@nav/*": [
-        "src/assets/nav/*"
+        "./src/assets/nav/*"
       ],
       "@info/*": [
-        "src/assets/info/*"
+        "./src/assets/info/*"
       ],
       "@ui/*": [
-        "src/assets/ui/*"
+        "./src/assets/ui/*"
       ],
       "@themes/*": [
-        "src/assets/themes/*"
+        "./src/assets/themes/*"
       ],
       "@controls/*": [
-        "src/assets/controls/*"
+        "./src/assets/controls/*"
       ],
       "@settings/*": [
-        "src/assets/settings/*"
+        "./src/assets/settings/*"
       ],
       "@logo/*": [
-        "src/assets/app/*"
+        "./src/assets/app/*"
       ],
       "@modules/*": [
-        "src/modules/*"
+        "./src/modules/*"
       ],
       "@interfaces/*": [
-        "src/interfaces/*"
+        "./src/interfaces/*"
       ],
       "@helpers/*": [
-        "src/helpers/*"
+        "./src/helpers/*"
       ],
       "@pages/*": [
-        "src/pages/*"
+        "./src/pages/*"
       ],
       "@slices/*": [
-        "src/slices/*"
+        "./src/slices/*"
       ],
       "@app/*": [
-        "src/app/*"
+        "./src/app/*"
       ],
       "@redux/*": [
-        "src/redux/*"
+        "./src/redux/*"
       ]
     }
   }

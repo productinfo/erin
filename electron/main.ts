@@ -1,4 +1,3 @@
-/* eslint-disable import/no-extraneous-dependencies */
 import {
   app, BrowserWindow, screen, nativeImage, Tray, nativeTheme,
 } from 'electron';
@@ -9,8 +8,7 @@ import tray from './tray';
 import initIPCEvents from './ipcEvents';
 import initPowerEvents from './powerEvents';
 import initUpdateEvents from './updateEvents';
-
-const debug = require('electron-debug');
+import debug from 'electron-debug';
 
 debug();
 

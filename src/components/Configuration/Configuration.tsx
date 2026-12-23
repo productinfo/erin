@@ -82,9 +82,9 @@ const renderSettingsItem = (
 };
 
 const Form: FC<Props> = ({
-  config, items, addWarning, theme, isSetup, activeIndex, saveConfig,
+  config, items, addWarning, theme, isSetup, activeIndex = 0, saveConfig,
 }: Props) => {
-  const prevPropsConfig = useRef<Config>();
+  const prevPropsConfig = useRef<Config | undefined>(undefined);
 
   useEffect(() => {
     if (prevPropsConfig.current) {
@@ -140,10 +140,6 @@ const Form: FC<Props> = ({
     </form>
   );
 };
-
-Form.defaultProps = {
-  activeIndex: 0,
-} as Props;
 
 const mapStateToProps = (state: RootState) => ({
   theme: state.theme,

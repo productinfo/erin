@@ -30,8 +30,8 @@ const objects = (obj1: any, obj2: any, onlyBooleanResult?: boolean): boolean | s
       if (Array.isArray(current) && !arrays(current, obj2[key])) {
         return negativeResult;
       }
-      if (typeof current === 'object' && !objects(current, obj2[key])) {
-        return negativeResult;
+      if (typeof current === 'object' && objects(current, obj2[key], onlyBooleanResult) !== true) {
+        return false;
       }
       if (current !== obj2[key] && typeof current !== 'object' && !Array.isArray(current)) {
         return negativeResult;

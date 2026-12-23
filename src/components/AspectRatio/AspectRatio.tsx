@@ -7,13 +7,8 @@ interface Props {
   handleClick?: () => void
 }
 
-const defaultProps = {
-  isActive: false,
-  handleClick: undefined,
-};
-
 const AspectRatio: FC<Props> = memo(({
-  src, isActive, handleClick,
+  src, isActive = false, handleClick,
 }: Props) => (
   <div
     className={`aspect-ratio ${isActive && 'active'}`}
@@ -27,7 +22,5 @@ const AspectRatio: FC<Props> = memo(({
     </div>
   </div>
 ));
-
-AspectRatio.defaultProps = defaultProps;
 
 export default AspectRatio;

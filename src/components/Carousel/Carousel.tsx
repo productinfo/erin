@@ -26,7 +26,7 @@ const CarouselButton: FC<ButtonProps> = ({ activeClass, handleClick }: ButtonPro
 const Carousel: FC<Props> = ({
   changeSlide, activeIndex, amount,
 }: Props) => {
-  const items: JSX.Element[] = [];
+  const items: React.JSX.Element[] = [];
 
   const renderButtons = () => {
     for (let i = 0; i < amount; i += 1) {
