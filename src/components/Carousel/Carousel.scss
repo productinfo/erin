@@ -1,4 +1,4 @@
-@import "../../style/main.scss";
+@use "../../style/main.scss" as *;
 
 .carousel {
     width: 100%;

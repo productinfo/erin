@@ -1,5 +1,5 @@
-@import "../../style/main.scss";
-@import "../../style/settings.scss";
+@use "../../style/main.scss" as *;
+@use "../../style/settings.scss" as *;
 
 .timer {
     justify-content: center;

@@ -1,5 +1,5 @@
-@import "../../style/main.scss";
-@import "../../style/settings.scss";
+@use "../../style/main.scss" as *;
+@use "../../style/settings.scss" as *;
 
 $shadow-dark: 0px 0px 38px rgba(0, 0, 0, 1);
 
@@ -48,7 +48,7 @@ $shadow-dark: 0px 0px 38px rgba(0, 0, 0, 1);
             &:nth-child(2) {
                 font-size: 22.4vw;
                 background: $gradient;
-                -webkit-background-clip: text;
+                background-clip: text;
                 color: transparent;
                 font-weight: 700;
                 text-shadow: none !important;

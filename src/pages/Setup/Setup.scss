@@ -1,5 +1,5 @@
-@import "../../style/nav.scss";
-@import "../../style/main.scss";
+@use "../../style/nav.scss" as *;
+@use "../../style/main.scss" as *;
 
 .setup {
     width: 100%;

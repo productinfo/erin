@@ -1,6 +1,6 @@
-@import "../../style/main.scss";
-@import "../../style/nav.scss";
-@import "../../style/settings.scss";
+@use "../../style/main.scss" as *;
+@use "../../style/nav.scss" as *;
+@use "../../style/settings.scss" as *;
 
 .dropdown {
     width: 100%;

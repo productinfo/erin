@@ -1,5 +1,5 @@
-@import "../../style/main.scss";
-@import "../../style/settings.scss";
+@use "../../style/main.scss" as *;
+@use "../../style/settings.scss" as *;
 
 $switch-on-shadow: -2px 1px 16.38px 1.62px rgba(0, 0, 0, 0.32);
 $switch-off-shadow: 2px 1px 17.7084px 0.2916px rgba(0, 0, 0, 0.32);

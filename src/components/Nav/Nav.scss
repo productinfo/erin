@@ -1,6 +1,6 @@
-@import "../../style/nav.scss";
-@import "../../style/main.scss";
-@import "../../style/settings.scss";
+@use "../../style/nav.scss" as *;
+@use "../../style/main.scss" as *;
+@use "../../style/settings.scss" as *;
 
 .nav {
     height: auto;

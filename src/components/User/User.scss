@@ -1,5 +1,5 @@
-@import "../../style/settings.scss";
-@import "../../style/main.scss";
+@use "../../style/settings.scss" as *;
+@use "../../style/main.scss" as *;
 
 .user {
     padding: 0;

@@ -1,5 +1,5 @@
-@import "../../style/main.scss";
-@import "../../style/settings.scss";
+@use "../../style/main.scss" as *;
+@use "../../style/settings.scss" as *;
 
 $placeholder-light: #d7d7d7;
 $placeholder-dark: #454546;

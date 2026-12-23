@@ -1,5 +1,5 @@
-@import "../../style/main.scss";
-@import "../../style/nav.scss";
+@use "../../style/main.scss" as *;
+@use "../../style/nav.scss" as *;
 
 .slider-container {
     width: 100%;
